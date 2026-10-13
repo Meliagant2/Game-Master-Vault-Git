@@ -2,8 +2,8 @@
 publish: true
 title: Home
 created: 2026-07-13T15:14:52.230+02:00
-modified: 2026-10-08T13:57:39.448+02:00
-published: 2026-10-08T13:57:39.448+02:00
+modified: 2026-10-13T10:45:18.004+02:00
+published: 2026-10-13T10:45:18.004+02:00
 tags:
   - "#Home"
 ---
@@ -42,3 +42,7 @@ views:
     imageFit: contain
 
 ```
+
+![[98. Diverses/Bilder/Item Bilder/Magische Rüstungen/Item Armor Light Helmet Dread Helm.png]]
+
+![[98. Diverses/Bilder/Item Bilder/Halsschmuck/Item Neck Talisman of Echoes.png]]
