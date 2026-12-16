@@ -1,9 +1,9 @@
 ---
 publish: true
-title: ☄️5e - Goodberry☄️
+title: ☄️5e - Goodberry
 created: 2026-07-30T15:42:57.071+02:00
-modified: 2026-09-07T13:00:12.252+02:00
-published: 2026-09-07T13:00:12.252+02:00
+modified: 2026-12-16T10:52:57.487+01:00
+published: 2026-12-16T10:52:57.487+01:00
 tags:
   - "#Spell"
   - "#5e"
@@ -28,7 +28,7 @@ source: Player's Handbook 2024
 
 Go Back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Conjuration/5e - School of Conjuration|5e - School of Conjuration]].
 
-# ☄️5e - Goodberry☄️☄️
+# ☄️5e - Goodberry☄️
 
 > [!wikibox]
 > |||

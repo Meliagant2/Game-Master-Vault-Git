@@ -2,8 +2,8 @@
 publish: true
 title: 🦸‍♀️(Legacy) 5e - Oathless🦸‍♀️
 created: 2026-07-28T10:25:11.789+02:00
-modified: 2026-09-15T12:46:14.937+02:00
-published: 2026-09-15T12:46:14.937+02:00
+modified: 2026-12-16T11:11:34.304+01:00
+published: 2026-12-16T11:11:34.304+01:00
 tags:
   - "#Subclass"
   - "#5e"
@@ -36,7 +36,7 @@ You gain oath spells at the paladin levels listed below. You always have these s
 
 **<u>13th level:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 4 Enchantment/5e - Charm Monster (Spell)|☄️Charm Monster]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 4 Illusion/5e - Greater Invisibility (Spell)|☄️Greater Invisibility]]
 
-**<u>17th level:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Geas (Spell)|☄️Geas]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Transmutation/5e - Level 5 Transmutation/5e - Passwall (Spell)|☄️Passwall]]
+**<u>17th level:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Geas (Spell)|☄️Geas]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Transmutation/5e - 000 Transmutation Control/5e - Passwall (Spell)|☄️Passwall]]
 
 ### Level 3: Coward's Escape
 
