@@ -2,8 +2,8 @@
 publish: true
 title: ☄️5e - Blood Magic Spells
 created: 2026-09-21T09:21:08.372+02:00
-modified: 2026-09-21T09:24:04.043+02:00
-published: 2026-09-21T09:24:04.043+02:00
+modified: 2026-12-17T09:21:55.513+01:00
+published: 2026-12-17T09:21:55.513+01:00
 tags:
   - "#Combatrules"
   - "#5e"
@@ -261,4 +261,43 @@ views:
       note.time: 25
       note.c: 25
 
+```
+
+<br>
+
+## List of all Blood Magic Feats
+
+```base
+filters:
+  and:
+    - ability.containsAny("Blood Magic")
+    - dateitags.containsAll("#Feat", "#5e")
+    - '!file.name.contains("(Legacy)")'
+formulas:
+  Feat: link(file, title)
+  titleasname: link(file, title)
+properties:
+  formula.titleasname:
+    displayName: Name
+views:
+  - type: table
+    name: 5e - Blood Magic; All Feats
+    order:
+      - formula.Feat
+      - category
+      - level
+      - prerequisite
+      - repeatable
+      - ability
+      - source
+    sort:
+      - property: level
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 243
+      note.level: 30
+      note.prerequisite: 144
+      note.repeatable: 34
 ```

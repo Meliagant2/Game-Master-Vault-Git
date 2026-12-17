@@ -3,8 +3,8 @@ publish: true
 title: 🦸‍♀️5e - Sorcerer
 description: A magic-wielder whose power springs forth from an innate element of their blood or heritage.
 created: 2026-07-20T12:11:02.585+02:00
-modified: 2026-12-16T10:25:53.212+01:00
-published: 2026-12-16T10:25:53.212+01:00
+modified: 2026-12-17T10:31:11.219+01:00
+published: 2026-12-17T10:31:11.219+01:00
 tags:
   - "#Classes"
   - "#5e"
@@ -90,7 +90,7 @@ Sorcerers are rare. Some family lines produce exactly one Sorcerer in every gene
 > |                                |                             |
 > | ------------------------------ |------------------------------ |
 > | **Armor Training**             | None                      |
-> | **Weapon Proficiencies**       | Simple Weapons                      |
+> | **Weapon Proficiencies**       | Simple                      |
 > | **Spellcasting Focus Proficiencies**| <u>Two Spellcasting Focus Category of your choice</u>                   |
 > | **Saving Throw Proficiencies** |<u>Choose one proficiency of each A and B:</u> **(A)** Constitution OR Wisdom; **(B)** Intelligence OR Charisma |
 > | **Skill Proficiencies**        |<u>Choose 2:</u> Arcana, Deception, Endurance, Insight, Intimidation, Occultism, Persuasion, Religion, Revelry |
@@ -210,11 +210,7 @@ views:
 
 ### Level 1: Latent Power (Flavor)
 
-Your sorcerous magic is palpabel, even to those who know nothing about the arcane. You gain the following benefits:
-
-**<u>All Eyes:</u>** As a **Bonus Action** you can spend `1` **Sorcery Point** to make your presence known. You emit a subtle pulse that causes all creatures within `60 feet` to take notice of you, allowing you to speak and be heard even in the midst of chaos. Every affected creature has **DISADV** on [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - WIS Skills/5e - Perception|💃Perception]] [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Ability Check/5e - Ability Check|🎲Checks]] until <u>the end of its next turn</u> and its **Passive Perception** is reduced by `5` during that time.
-
-**<u>Magic Susceptibility:</u>** You know the [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Divination/5e - Level 1 Divination/5e - Detect Magic (Spell)|☄️Detect Magic]] spell. You can cast it <u>once</u> without expending any _Mana Points_ and you must finish a **Long Rest** before you can do so again. If you cast the spell in this way, it doesn't require [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Concentration/5e - Concentration|🎲Concentration]].
+You know the [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Divination/5e - Level 1 Divination/5e - Detect Magic (Spell)|☄️Detect Magic]] spell. You can cast it <u>once</u> without expending any _Mana Points_ and you must finish a **Long Rest** before you can do so again. If you cast the spell in this way, it doesn't require [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Concentration/5e - Concentration|🎲Concentration]].
 
 ### Level 1: Innate Sorcery
 
