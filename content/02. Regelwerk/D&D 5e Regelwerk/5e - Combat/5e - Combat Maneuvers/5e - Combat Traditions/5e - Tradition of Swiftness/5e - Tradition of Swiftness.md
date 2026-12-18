@@ -3,8 +3,8 @@ publish: true
 title: 🤺5e - Swiftness
 description: Mobility, Speed, Fast Strikes, Ranged
 created: 2026-08-12T07:59:31.100+02:00
-modified: 2026-09-28T11:05:09.888+02:00
-published: 2026-09-28T11:05:09.888+02:00
+modified: 2026-12-18T09:13:07.410+01:00
+published: 2026-12-18T09:13:07.410+01:00
 tags:
   - "#Combatrules"
   - "#5e"
@@ -14,10 +14,10 @@ dateitags:
 classes:
   - Adept
   - Barbarian
-  - Blood Hunter
   - Fighter
   - Hunter
   - Rogue
+  - Slayer
 status: ✅
 ---
 
@@ -27,7 +27,7 @@ Go back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Combat Maneuvers/5e
 
 _Mobility, Speed, Fast Strikes, Ranged_
 
-Swiftness Maneuvers are available to the following classes: _Adept,Barbarian,Blood Hunter,Fighter,Hunter,Rogue_
+Swiftness Maneuvers are available to the following classes: _Adept,Barbarian,Fighter,Hunter,Rogue,Slayer_
 
 ```base
 filters:

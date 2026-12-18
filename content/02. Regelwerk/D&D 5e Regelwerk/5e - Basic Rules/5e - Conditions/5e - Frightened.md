@@ -2,8 +2,8 @@
 publish: true
 title: ☠️5e - Frightened
 created: 2026-07-20T12:11:03.044+02:00
-modified: 2026-08-14T08:43:46.169+02:00
-published: 2026-08-14T08:43:46.169+02:00
+modified: 2026-12-18T10:40:19.247+01:00
+published: 2026-12-18T10:40:19.247+01:00
 tags:
   - "#Grundregeln"
   - "#5e"

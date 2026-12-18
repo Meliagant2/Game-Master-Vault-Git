@@ -3,8 +3,8 @@ publish: true
 title: 🦸‍♀️5e - Rogue
 description: A master of stealth and subterfuge, reliant on trickery, keen reflexes, and quick fingers to gain the upper hand.
 created: 2026-07-20T12:11:02.585+02:00
-modified: 2026-12-17T11:34:22.008+01:00
-published: 2026-12-17T11:34:22.008+01:00
+modified: 2026-12-18T09:08:57.081+01:00
+published: 2026-12-18T09:08:57.081+01:00
 tags:
   - "#Classes"
   - "#5e"
@@ -145,7 +145,7 @@ properties:
     displayName: Name
 views:
   - type: table
-    name: 5e - Template; Choose Combat Tradition
+    name: 5e - Rogue; Choose Combat Tradition
     filters:
       and:
         - dateitags.containsAll("#5e", "#Combattradition")

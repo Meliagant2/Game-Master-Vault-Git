@@ -3,8 +3,8 @@ publish: true
 title: 🤺5e - Attentiveness
 description: Insightful, Reactive, Perceptive
 created: 2026-08-12T07:53:25.700+02:00
-modified: 2026-09-28T11:04:54.434+02:00
-published: 2026-09-28T11:04:54.434+02:00
+modified: 2026-12-18T09:13:30.238+01:00
+published: 2026-12-18T09:13:30.238+01:00
 tags:
   - "#Combatrules"
   - "#5e"
@@ -13,12 +13,12 @@ dateitags:
   - "#5e"
 classes:
   - Adept
-  - Blood Hunter
   - Fighter
   - Hunter
   - Marshal
   - Paladin
   - Rogue
+  - Slayer
 status: ✅
 ---
 
@@ -28,7 +28,7 @@ Go back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Combat Maneuvers/5e
 
 _Insightful, Reactive, Perceptive_
 
-Attentiveness Maneuvers are available to the following classes: _Adept,Blood Hunter,Fighter,Hunter,Marshal,Paladin,Rogue_
+Attentiveness Maneuvers are available to the following classes: _Adept,Fighter,Hunter,Marshal,Paladin,Rogue,Slayer_
 
 ```base
 filters:

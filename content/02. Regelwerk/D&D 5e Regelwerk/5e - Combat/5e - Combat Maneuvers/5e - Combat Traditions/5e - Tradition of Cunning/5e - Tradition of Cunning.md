@@ -3,8 +3,8 @@ publish: true
 title: 🤺5e - Cunning
 description: Diversion, Feinting, Mental, Stealth
 created: 2026-08-12T07:59:03.991+02:00
-modified: 2026-09-28T11:05:03.118+02:00
-published: 2026-09-28T11:05:03.118+02:00
+modified: 2026-12-18T09:13:21.391+01:00
+published: 2026-12-18T09:13:21.391+01:00
 tags:
   - "#Combatrules"
   - "#5e"
@@ -13,11 +13,11 @@ dateitags:
   - "#5e"
 classes:
   - Adept
-  - Blood Hunter
   - Fighter
   - Hunter
   - Marshal
   - Rogue
+  - Slayer
 status: ✅
 ---
 
@@ -27,7 +27,7 @@ Go back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Combat Maneuvers/5e
 
 _Diversion, Feinting, Mental, Stealth_
 
-Cunning Maneuvers are available to the following classes: _Adept,Blood Hunter,Fighter,Hunter,Marshal,Rogue_
+Cunning Maneuvers are available to the following classes: _Adept,Fighter,Hunter,Marshal,Rogue,Slayer_
 
 ```base
 filters:

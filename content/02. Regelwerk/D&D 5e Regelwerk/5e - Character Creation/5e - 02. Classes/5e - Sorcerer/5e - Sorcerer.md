@@ -3,8 +3,8 @@ publish: true
 title: 🦸‍♀️5e - Sorcerer
 description: A magic-wielder whose power springs forth from an innate element of their blood or heritage.
 created: 2026-07-20T12:11:02.585+02:00
-modified: 2026-12-17T10:31:11.219+01:00
-published: 2026-12-17T10:31:11.219+01:00
+modified: 2026-12-18T09:46:09.236+01:00
+published: 2026-12-18T09:46:09.236+01:00
 tags:
   - "#Classes"
   - "#5e"
@@ -249,15 +249,21 @@ Because your magic flows from within, you can alter your spells to suit your nee
 
 > [!charakterklasse]- **Metamagic options**
 >
+> ###
+>
 > ##### Careful Spell
 >
 > **Cost:** 1 Sorcery Point
 > When you cast a spell that forces other creatures to make a [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Save]], you can protect some of those creatures from the spell's full force. To do so, spend `1` **Sorcery Point** and choose a number of those creatures up to `your CHA (minimum of 1)`. A chosen creature automatically _**succeeds**_ on its [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Save]] against the spell, and it takes _no damage_ if it would normally take _half damage_ on a successful save.
 >
+> ###
+>
 > ##### Distant Spell
 >
 > **Cost:** 1 Sorcery Point
 > When you cast a spell that has a range of at least <u>5 feet</u>, you can spend `1` **Sorcery Point** to double the spell's range. Or when you cast a spell that has a range of _Touch_, you can spend `1` **Sorcery Point** to make the spell's range <u>30 feet</u>.
+>
+> ###
 >
 > ##### Empowered Spell
 >
@@ -266,6 +272,8 @@ Because your magic flows from within, you can alter your spells to suit your nee
 >
 > You can use **Empowered Spell** even if you've already used a different **Metamagic Option** during the casting of the spell.
 >
+> ###
+>
 > ##### Extended Spell
 >
 > **Cost:** 1 Sorcery Point
@@ -273,15 +281,21 @@ Because your magic flows from within, you can alter your spells to suit your nee
 >
 > If the affected spell requires [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Concentration/5e - Concentration|🎲Concentration]], you have **ADV** on any [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Save]] you make to maintain that [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Concentration/5e - Concentration|🎲Concentration]].
 >
+> ###
+>
 > ##### Heightened Spell
 >
 > **Cost:** 2 Sorcery Points
 > When you cast a spell that forces a creature to make a [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Save]], you can spend `2` **Sorcery Points** to give one target of the spell **DISADV** on [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Saves]] against the spell.
 >
+> ###
+>
 > ##### Quickened Spell
 >
 > **Cost:** 2 Sorcery Points
 > When you cast a spell that has a casting time of an **Action**, you can spend `2` **Sorcery Points** to change the casting time to a **Bonus Action** for this casting. (Rules for [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Casting Time/5e - One Spell with a Spell Slot per Turn|☄️One Spell with a Spell Slot per Turn]] still apply.)
+>
+> ###
 >
 > ##### Seeking Spell
 >
@@ -290,15 +304,21 @@ Because your magic flows from within, you can alter your spells to suit your nee
 >
 > You can use **Seeking Spell** even if you've already used a different **Metamagic Option** during the casting of the spell.
 >
+> ###
+>
 > ##### Subtle Spell
 >
 > **Cost:** 1 Sorcery Point
 > When you cast a spell, you can spend `1` **Sorcery Point** to cast it without any [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Spell Components/5e - Material Components|☄️Material]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Spell Components/5e - Somatic Components|☄️Somatic]], or [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Spell Components/5e - Verbal Components|☄️Verbal]] components, except [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Rules/5e - Spell Components/5e - Material Components|☄️Material]] components that are consumed by the spell or that have a cost specified in the spell.
 >
+> ###
+>
 > ##### Transmuted Spell
 >
 > **Cost:** 1 Sorcery Point
 > When you cast a spell that deals a type of damage from the following list, you can spend `1` **Sorcery Point** to change that damage type to one of the other listed types: <u>Acid</u>, <u>Cold</u>, <u>Fire</u>, <u>Lightning</u>, <u>Poison</u>, <u>Thunder</u>.
+>
+> ###
 >
 > ##### Twinned Spell
 >

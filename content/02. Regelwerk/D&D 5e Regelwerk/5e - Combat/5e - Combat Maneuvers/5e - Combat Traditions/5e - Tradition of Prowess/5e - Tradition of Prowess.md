@@ -3,8 +3,8 @@ publish: true
 title: 🤺5e - Prowess
 description: Tactical, Skilled, Confidence, Conviction, Resist Magic
 created: 2026-08-12T07:59:22.819+02:00
-modified: 2026-09-28T11:05:06.832+02:00
-published: 2026-09-28T11:05:06.832+02:00
+modified: 2026-12-18T09:13:14.849+01:00
+published: 2026-12-18T09:13:14.849+01:00
 tags:
   - "#Combatrules"
   - "#5e"
@@ -13,11 +13,11 @@ dateitags:
   - "#5e"
 classes:
   - Barbarian
-  - Blood Hunter
   - Fighter
   - Hunter
   - Marshal
   - Paladin
+  - Slayer
 status: ✅
 ---
 
@@ -27,7 +27,7 @@ Go back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Combat Maneuvers/5e
 
 _Tactical, Skilled, Confidence, Conviction, Resist Magic_
 
-Prowess Maneuvers are available to the following classes: _Barbarian,Blood Hunter,Fighter,Hunter,Marshal,Paladin_
+Prowess Maneuvers are available to the following classes: _Barbarian,Fighter,Hunter,Marshal,Paladin,Slayer_
 
 ```base
 filters:
