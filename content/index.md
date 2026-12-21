@@ -2,8 +2,8 @@
 publish: true
 title: Home
 created: 2026-07-13T15:14:52.230+02:00
-modified: 2026-12-15T09:34:08.682+01:00
-published: 2026-12-15T09:34:08.682+01:00
+modified: 2026-12-21T11:13:14.470+01:00
+published: 2026-12-21T11:13:14.470+01:00
 tags:
   - "#Home"
 ---
@@ -42,3 +42,7 @@ views:
     imageFit: contain
 
 ```
+
+![[98. Diverses/Bilder/Monster Bilder/Monster Wereraven.png]]
+
+![[98. Diverses/Bilder/Regelwerk Bilder/Regelwerk Klasse Sidekick Expert 5e.png]]

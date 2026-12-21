@@ -3,8 +3,8 @@ publish: true
 title: 🦸‍♀️5e - Expert Sidekick
 description: The Expert is a master of certain tasks or knowledge, favoring cunning over brawn. It might be a scout, a musician, a librarian, a clever street kid, a wily merchant, or a burglar.
 created: 2026-12-21T09:15:10.824+01:00
-modified: 2026-12-21T09:57:17.925+01:00
-published: 2026-12-21T09:57:17.925+01:00
+modified: 2026-12-21T10:34:46.328+01:00
+published: 2026-12-21T10:34:46.328+01:00
 tags:
   - "#Classes"
   - "#5e"
@@ -89,8 +89,6 @@ There's no limit on the number of sidekicks in a group, but having more than one
 ### Level 1: Expertise (Flavor)
 
 You gain the following benefits:
-
-**<u>Languages:</u>** You have <u>three</u> **mastery levels** in [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Languages/5e - Exotic Languages/5e - Exotic Languages To Do/5e - Thieves Cant|🗣️Thieves Cant]] and you gain <u>two</u> **mastery levels** in <u>one</u> [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Languages/5e - Languages|🗣️Language]] of your choice.
 
 **<u>No Expertise Cap:</u>** Whenever you gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise]] in a [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Skills|💃Skill]], you can treat your [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise cap]] for that [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Skills|💃Skill]] as `5`.
 
