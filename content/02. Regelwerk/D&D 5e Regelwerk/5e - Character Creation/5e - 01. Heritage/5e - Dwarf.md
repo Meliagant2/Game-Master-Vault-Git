@@ -2,8 +2,8 @@
 publish: true
 title: 👥5e - Dwarf
 created: 2026-07-20T12:11:02.463+02:00
-modified: 2026-09-25T08:59:39.293+02:00
-published: 2026-09-25T08:59:39.293+02:00
+modified: 2026-12-22T09:53:37.618+01:00
+published: 2026-12-22T09:53:37.618+01:00
 tags:
   - "#Heritage"
   - "#5e"
@@ -51,7 +51,7 @@ Although they are often strong and muscular, dwarves are not tall. Their broad, 
 ### Basic Dwarf Traits
 
 **<u>Darkvision:</u>** You have [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Adventuring/5e - Vision and Light/5e - Senses/5e - Darkvision|👁️Darkvision]] with a range of <u>120 feet</u>.
-**<u>Dwarven Resilience:</u>** You have <u>Resistance</u> to <u>Poison</u> Damage. You also have **ADV** on [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Saves]] you make to avoid or end the [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Conditions/5e - Poisoned|☠️Poisoned]] condition.
+**<u>Dwarven Resilience:</u>** You have <u>Resistance</u> to <u>Poison</u> damage. You also have **ADV** on [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Saving Throw/5e - Saving Throw|🎲Saves]] you make to avoid or end the [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Conditions/5e - Poisoned|☠️Poisoned]] condition.
 **<u>Dwarven Toughness:</u>** Your [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Hit Points/5e - Hit Points|💖Hit Point]] maximum increases by `1`, and it increases by `1` again whenever you gain a level.
 **<u>Stonecunning:</u>** As a **Bonus Action**, you gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Adventuring/5e - Vision and Light/5e - Senses/5e - Tremorsense|👁️Tremorsense]] with a range of <u>60 feet</u> for <u>10 minutes</u>. You must be on a stone surface or touching such a surface to use this [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Adventuring/5e - Vision and Light/5e - Senses/5e - Tremorsense|👁️Tremorsense]]. The stone can be natural or worked. <u>Once</u> you've used this benefit, you can't use it again until you finish a **Long Rest**.
 

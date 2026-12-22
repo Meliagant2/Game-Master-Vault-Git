@@ -3,8 +3,8 @@ publish: true
 title: 🦸‍♀️5e - Cleric
 description: A holy guardian that channels divine energies to both heal and harm in service to their higher power.
 created: 2026-07-20T12:11:02.541+02:00
-modified: 2026-09-29T09:03:25.844+02:00
-published: 2026-09-29T09:03:25.844+02:00
+modified: 2026-12-22T10:06:25.343+01:00
+published: 2026-12-22T10:06:25.343+01:00
 tags:
   - "#Classes"
   - "#5e"
@@ -536,19 +536,37 @@ Choose <u>two</u> of the following damage types: <u>Acid</u>, <u>Cold</u>, <u>Fi
 
 Choose one of the following **Divine Domains**, you see yourself, your deity, or your pantheon most represented in (Alternatively, each domain lists one god of my world as a guideline. I might list more than one title, but they all reference one god. The titles are in english, just like this text, because german looks weird between all the english). Each Domain ensures you always have certain spells prepared. When you reach a _Cleric level_ specified in the <u>Domain Spells table</u>, you thereafter always have the listed spells prepared.
 
-##### Domain of Lies
-
-_**<u>God:</u>**_ _The lord of Lies, Lord of the Hells, Supreme master of the Hells, Fulfiller of Wishes_
-
-**<u>1st level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 1 Enchantment/5e - Charm Person (Spell)|☄️Charm Person]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 1 Illusion/5e - Disguise Self (Spell)|☄️Disguise Self]]
-
-**<u>3rd level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 2 Illusion/5e - Invisibility (Spell)|☄️Invisibility]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - Level 2 Abjuration/5e - Pass without Trace (Spell)|☄️Pass without Trace]]
-
-**<u>5th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 3 Illusion/5e - Hypnotic Pattern (Spell)|☄️Hypnotic Pattern]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - Level 3 Abjuration/5e - Nondetection (Spell)|☄️Nondetection]]
-
-**<u>7th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 4 Enchantment/5e - Confusion (Spell)|☄️Confusion]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Conjuration/5e - Level 4 Conjuration/5e - Dimension Door (Spell)|☄️Dimension Door]]
-
-**<u>9th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Dominate Person (Spell)|☄️Dominate Person]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Modify Memory (Spell)|☄️Modify Memory]]
+> [!charakterklasse]- Divine Domains
+>
+> ##### Domain of Lies
+>
+> _**<u>God:</u>**_ _The lord of Lies, Lord of the Hells, Supreme master of the Hells, Fulfiller of Wishes_
+>
+> **<u>1st level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 1 Enchantment/5e - Charm Person (Spell)|☄️Charm Person]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 1 Illusion/5e - Disguise Self (Spell)|☄️Disguise Self]]
+>
+> **<u>3rd level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 2 Illusion/5e - Invisibility (Spell)|☄️Invisibility]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - Level 2 Abjuration/5e - Pass without Trace (Spell)|☄️Pass without Trace]]
+>
+> **<u>5th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Illusion/5e - Level 3 Illusion/5e - Hypnotic Pattern (Spell)|☄️Hypnotic Pattern]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - Level 3 Abjuration/5e - Nondetection (Spell)|☄️Nondetection]]
+>
+> **<u>7th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 4 Enchantment/5e - Confusion (Spell)|☄️Confusion]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Conjuration/5e - Level 4 Conjuration/5e - Dimension Door (Spell)|☄️Dimension Door]]
+>
+> **<u>9th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Dominate Person (Spell)|☄️Dominate Person]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - 000 Enchantment Control/5e - Modify Memory (Spell)|☄️Modify Memory]]
+>
+> ###
+>
+> ##### Domain of Death
+>
+> _**<u>God:</u>**_ _The Silent Lord, The Ferryman, The Light in the End, The Breath of Life_
+>
+> **<u>1st level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Enchantment/5e - Level 1 Enchantment/5e - Bane (Spell)|☄️Bane]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 1 Necromancy/5e - False Life (Spell)|☄️False Life]]
+>
+> **<u>3rd level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 2 Necromancy/5e - Gentle Repose (Spell)|☄️Gentle Repose]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 2 Necromancy/5e - Ray of Enfeeblement (Spell)|☄️Ray of Enfeeblement]]
+>
+> **<u>5th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 3 Necromancy/5e - Life Transference (Spell)|☄️Life Transference]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 3 Necromancy/5e - Vampiric Touch (Spell)|☄️Vampiric Touch]]
+>
+> **<u>7th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - Level 4 Necromancy/5e - Blight (Spell)|☄️Blight]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - Level 4 Abjuration/5e - Death Ward (Spell)|☄️Death Ward]]
+>
+> **<u>9th level Cleric:</u>** [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Abjuration/5e - 000 Abjuration Control/5e - Antilife Shell (Spell)|☄️Antilife Shell]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Spellcasting/5e - Spell Categorization/5e - Schools of Magic/5e - School of Necromancy/5e - 000 Necromancy Control/5e - Raise Dead (Spell)|☄️Raise Dead]]
 
 > [!warnung]- WIP
 > Currently I only created the Domain of Lies, since that is the one we are playing with right now. There are more Domains to come in the future.

@@ -3,47 +3,25 @@ publish: true
 title: 🦸‍♀️5e - Demon Slayer
 description: Demon Slayers undergo the Hunter's Bane to protect the mortal realms against the forces of demonkind.
 created: 2026-08-26T11:43:31.498+02:00
-modified: 2026-12-18T12:16:32.000+01:00
-published: 2026-12-18T12:16:32.000+01:00
+modified: 2026-12-22T09:20:32.053+01:00
+published: 2026-12-22T09:20:32.053+01:00
 tags:
   - "#Subclass"
   - "#5e"
 dateitags:
   - "#Subclass"
   - "#5e"
-status: ⏳
+status: ✅
 class:
   - "[[5e - Slayer]]"
 source: Self
 ---
 
-> [!metadata]- Metadata
->
-> > [!metadataoption]- Status
-> >
-> > #### Status
-> >
-> > | | |
-> > |---|---|
-> > |**Status** | `INPUT[Status][:status]` |
-> > |**Publish**|`INPUT[inlineSelect(option(true), option(false)):publish]`|
->
-> > [!metadataoption]- Info
-> >
-> > #### Info
-> >
-> > | | |
-> > |---|---|
-> > |**Display Title** | `INPUT[textArea:title]`|
-> > |**Kurzbeschreibung** |  `INPUT[textArea:description]`|
-> > |**Klasse**|`INPUT[inlineListSuggester(optionQuery(#Classes AND #5e AND !"98. Diverses" AND !#Legacy), useLinks(partial)):class]` |
-> > |**Source** | `INPUT[textArea:source]`|
-
 # 🦸‍♀️5e - Demon Slayer🦸‍♀️
 
 ### Level 3: Hellish Resistance (Flavor)
 
-Whenever you would take <u>Fire</u> damage, you reduce that damage by an amount equal to `your Slayer level`. If you reduce the damage to `0`, you regain [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Hit Points/5e - Hit Points|💖Hit Points]] equal to `(your Slayer level) - (the amount the damage was reduced by)`
+You gain <u>Resistance</u> to <u>Fire</u> damage. If you already have <u>Resistance</u> to <u>Fire</u> damage, you gain <u>Immunity</u> instead.
 
 ### Level 3: Devil's Sight
 
@@ -76,9 +54,13 @@ Your **Crimson Brand** gains the following improvements:
 
 **<u>Wound the Wicked:</u>** <u>Once per turn</u>, when you deal damage to the branded creature, the creature gains the [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Conditions/5e - Heavily Wounded|☠️Heavily Wounded]] condition until <u>the start of your next turn</u>.
 
-### Level 15: XXX
+### Level 15: Fiendish Blood
 
-### Level 19: XXX
+<u>Once per turn</u>, while your **Crimson Brand** is active, if you take damage from a creature that you can _see_ within <u>60 feet</u> of yourself, the creature takes `2d10` <u>Fire</u> damage.
+
+### Level 19: Fire Absorbtion
+
+You gain <u>Immunity</u> to <u>Fire</u> damage. If you already have <u>Immunity</u> to <u>Fire</u> damage, whenever you are subjected to <u>Fire</u> damage, you regain a number of [[02. Regelwerk/D&D 5e Regelwerk/5e - Combat/5e - Hit Points/5e - Hit Points|💖Hit Points]] equal to the <u>Fire</u> damage dealt.
 
 ## Source
 
