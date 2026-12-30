@@ -35,7 +35,7 @@ You either have inspiration or you don’t; if you already have inspiration and 
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Destinies WIP/5e - Ice (Destiny).md|🔮5e - Ice]]                                                |
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Destinies WIP/5e - Knowledge (Destiny).md|🔮5e - Knowledge]]                                    |
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Metamorphosis (Destiny).md|🔮5e - Metamorphosis]]                                               |
-> | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Destinies WIP/5e - Preservation (Destiny).md|🔮5e - Preservation]]                              |
+> | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Preservation (Destiny).md|🔮5e - Preservation]]                                                 |
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Prophecy (Destiny).md|🔮5e - Prophecy]]                                                         |
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Destinies WIP/5e - Return to Glory (Destiny).md|🔮5e - Return to Glory]]                        |
 > | [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 06. Destiny/5e - Destinies WIP/5e - Revenge (Destiny).md|🔮5e - Revenge]]                                        |

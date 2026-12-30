@@ -2,8 +2,8 @@
 publish: true
 title: 🎎5e - Cosmopolitan
 created: 2026-07-20T17:59:28.825+02:00
-modified: 2026-12-29T19:09:16.901+01:00
-published: 2026-12-29T19:09:16.901+01:00
+modified: 2026-12-30T08:08:24.977+01:00
+published: 2026-12-30T08:08:24.977+01:00
 tags:
   - "#Culture"
   - "#5e"
@@ -11,12 +11,12 @@ dateitags:
   - "#Culture"
   - "#5e"
 status: ✅
-sprachen:
-  - Gemeinsprache
-  - Spielerwahl
+languages:
+  - Common
+  - Two Additional
 proficiencies:
   - Culture
-  - Skill - Spielerwahl
+  - Skill
 ---
 
 Go back to [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 04. Culture/5e - 04. Culture|5e - 04. Culture]].
@@ -29,6 +29,6 @@ Folks tend to have polarized opinions on the city—you either love it or hate i
 
 Characters raised in the cosmopolitan culture share a variety of traits in common with one another:
 
-**<u>Skill Proficiency:</u>** You gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Proficiency|🎲Proficiency]] in [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Knowledge Skills/5e - Culture|5e - Culture]] and in one other [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Skills|💃Skill]] of your choice, or one level of [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise]] if you are already _proficient_.
+**<u>Skill Proficiency:</u>** You gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Proficiency|🎲Proficiency]] in [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Knowledge Skills/5e - Culture|💃Culture]] and in one other [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Skills|💃Skill]] of your choice, or one level of [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise]] if you are already _proficient_.
 
 **<u>Languages:</u>** You have <u>three</u> **mastery levels** in [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Languages/5e - Mortal Languages/5e - Common|🗣️Common]] and you gain three **mastery levels** in <u>two</u> [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Languages/5e - Languages|🗣️Languages]] each of your choice.

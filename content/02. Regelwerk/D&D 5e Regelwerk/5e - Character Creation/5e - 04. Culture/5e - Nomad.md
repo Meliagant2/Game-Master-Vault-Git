@@ -2,8 +2,8 @@
 publish: true
 title: 🎎5e - Nomad
 created: 2026-07-20T18:00:21.058+02:00
-modified: 2026-09-25T09:44:11.266+02:00
-published: 2026-09-25T09:44:11.266+02:00
+modified: 2026-12-30T08:06:59.017+01:00
+published: 2026-12-30T08:06:59.017+01:00
 tags:
   - "#Culture"
   - "#5e"
@@ -13,7 +13,6 @@ dateitags:
 status: ✅
 proficiencies:
   - Survival
-  - 
 languages:
   - Common
   - Two Additional

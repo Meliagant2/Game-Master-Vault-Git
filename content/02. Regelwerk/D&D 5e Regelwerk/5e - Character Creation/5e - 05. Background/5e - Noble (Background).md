@@ -2,8 +2,8 @@
 publish: true
 title: ⛏️5e - Noble
 created: 2026-07-21T13:46:29.234+02:00
-modified: 2026-12-29T19:19:06.387+01:00
-published: 2026-12-29T19:19:06.387+01:00
+modified: 2026-12-30T08:03:42.912+01:00
+published: 2026-12-30T08:03:42.912+01:00
 tags:
   - "#Background"
   - "#5e"
@@ -27,11 +27,13 @@ You come from a family with hereditary power. Since you’re taking up a life of
 
 **<u>Ability Score Increases:</u>** `+1` to <u>Strength</u> and one other ability score (both to a maximum of `+4`).
 
+**<u>Feat:</u>** <u>Choose one:</u> [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 03. Feats/5e - Origin Feats/5e - Origin Feats Generic/5e - Lucky|🥇Lucky]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 03. Feats/5e - Origin Feats/5e - Origin Feats Generic/5e - Magic Initiate|🥇Magic Initiate]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 03. Feats/5e - Origin Feats/5e - Origin Feats Generic/5e - Skilled|🥇Skilled]] or a **special** [[02. Regelwerk/D&D 5e Regelwerk/5e - Character Creation/5e - 03. Feats/5e - Origin Feats/5e - Origin Feats|🥇Origin Feat]].
+
 **<u>Skill Proficiency:</u>** You gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Proficiency|🎲Proficiency]] in [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Knowledge Skills/5e - Culture|💃Culture]] and [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Skills/5e - Knowledge Skills/5e - History|💃History]], or one level of [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise]] if you are already _proficient_.
 
 **<u>Tool Proficiencies</u>:** You gain [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Proficiency|🎲Proficiency]] with one [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Equipment/5e - Tools/5e - Gaming Sets/5e - Gaming Sets|🛠️Gaming Set]] of your choice, or one level of [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - D20 Tests/5e - Proficiency/5e - Expertise|🎲Expertise]], if you are already _proficient_.
 
-**<u>Equipment:</u>** clothes, signet ring, writ detailing your family tree, 10 silver
+**<u>Equipment:</u>** A [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Equipment/5e - Tools/5e - Gaming Sets/5e - Gaming Sets|🛠️Gaming Set]] (the one you chose as your proficiency above), [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Equipment/5e - Clothing/5e - Fine Clothes|👔Fine Clothes]], [[02. Regelwerk/D&D 5e Regelwerk/5e - Basic Rules/5e - Equipment/5e - Oils/5e - Perfume|🏺Perfume]], `6d4` Silver Pieces.
 
 **<u>Connection and Memento:</u>** Roll <u>1d10</u>, choose, or make up your own.
 
